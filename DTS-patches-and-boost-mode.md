@@ -13,4 +13,4 @@ Here's a snippet that you can add to your **rc.local** to get performances on RK
     echo none > /sys/class/leds/miqi:green:fan/trigger
     echo heartbeat > /sys/class/leds/miqi:green:user/trigger
 
-Note that **without a real 5.0V 2.0+A power supply, you won't be able to get the best performances out of this board**.
+Note that **without a real 5.0V 2.0+A power supply, you won't be able to draw the best performances from this board**.
